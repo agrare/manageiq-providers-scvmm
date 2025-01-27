@@ -14,7 +14,7 @@ class ManageIQ::Providers::Microsoft::InfraManager < ManageIQ::Providers::InfraM
   require_nested :Template
   require_nested :Vm
 
-  include_concern "Powershell"
+  include Powershell
 
   supports :catalog
   supports :create

@@ -1,6 +1,6 @@
 class ManageIQ::Providers::Microsoft::InfraManager::Vm < ManageIQ::Providers::InfraManager::Vm
-  include_concern 'ManageIQ::Providers::Microsoft::InfraManager::VmOrTemplateShared'
-  include_concern 'Operations'
+  include ManageIQ::Providers::Microsoft::InfraManager::VmOrTemplateShared
+  include Operations
 
   supports :reboot_guest do
     unsupported_reason_add(:reboot_guest, unsupported_reason(:control)) unless supports?(:control)

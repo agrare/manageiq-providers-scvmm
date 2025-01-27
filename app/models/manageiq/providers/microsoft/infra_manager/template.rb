@@ -1,5 +1,5 @@
 class ManageIQ::Providers::Microsoft::InfraManager::Template < ManageIQ::Providers::InfraManager::Template
-  include_concern 'ManageIQ::Providers::Microsoft::InfraManager::VmOrTemplateShared'
+  include ManageIQ::Providers::Microsoft::InfraManager::VmOrTemplateShared
 
   supports :provisioning do
     if ext_management_system
